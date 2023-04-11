@@ -11,4 +11,21 @@ O software, a ser implementado, deve monitorar as ****vendas**** (monitorando a 
 A solução do software não vai incluir pagamentos online. 
 ## 1.3 Visão geral
 Este documento descreve os detalhes sobre as características do software de delivery a ser desenvolvido, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
+# 2. Posição
+## 2.1 Oportunidade de negócios
+A forma como se dá o controle e gestão da lanchonete, principalmente no delivery, não se adequa mais às necessidades atuais do estabelecimento. Isso ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter os dados relacionados e informar os responsáveis.
+
+Nosso projeto visa solucionar este problema por meio da informatização do sistema de gerencia de produtos, vendas e pedidos.
+## 2.2 Instrução do problema
+
+
+O problema seria | a dificuldade no controle e gerenciamento das informações quanto a pedidos e vendas.
+-- | --
+que afeta | a gerência, os funcionários e os clientes.
+cujo impacto é | atraso nos pedidos, falta de controle de produtos vendas e pedidos.
+e uma boa solução seria | um controle informatizado da vida acadêmica dos alunos com maior integração dos responsáveis.
+
+
+
+
 
