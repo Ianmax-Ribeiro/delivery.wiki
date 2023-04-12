@@ -13,7 +13,7 @@ A solução do software não vai incluir pagamentos online.
 Este documento descreve os detalhes sobre as características do software de delivery a ser desenvolvido, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
 # 2. Posição
 ## 2.1 Oportunidade de negócios
-A forma como se dá o controle e gestão da lanchonete, principalmente no delivery, não se adequa mais às necessidades atuais do estabelecimento. Isso ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter os dados relacionados e informar os responsáveis.
+A forma como se dá o controle e gestão da lanchonete, principalmente no delivery, não se adéqua mais às necessidades atuais do estabelecimento. Isso ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter os dados relacionados e informar os responsáveis.
 
 Nosso projeto visa solucionar este problema por meio da informatização do sistema de gerencia de produtos, vendas e pedidos.
 ## 2.2 Instrução do problema
@@ -33,9 +33,9 @@ cujo impacto é | falta de controle de estoque e vendas.
 e uma boa solução seria | um controle informatizado das vendas feitas em um período.
 
 ## 2.3 Instrução de posição do produto
-Para | O corpo de gerência e clientes
+Para | para a equipe de gestão e clientes
 -- | --
-que | necessitam de uma ferramenta para o controle e gerenciamento de vendas. 
+que | necessitam de uma ferramenta para o controle e gerenciamento de vendas e pedidos. 
 o(a) | ****I_Burgue**** é um app.
 que | faz o controle, a gerencia e informatização de pedidos e vendas para os clientes e para a gerência de estabelecimento.
 diferente do | método tradicional feito manualmente.
@@ -46,20 +46,20 @@ nosso produto | é um alternativa eficaz e funcional para o problema já existen
 
 Nome | Descrição | Responsabilidade
 -- | -- | --
-Equipe de desenvolvimento | Estudantes da Universidade de Brasília da disciplina de MDS. | Desenvolver e Implementar o software.
-Equipe de Gestão de Projeto | Estudantes da Universidade de Brasília da disciplina de GPP. | Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.
+Equipe de desenvolvimento | Estudantes do IFPI Campus Angical. | Desenvolver e Implementar o software.
+Equipe de Gestão de Projeto | Estudantes do IFPI Campus Angical. | Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.
 Clientes | Hamburgueria Sr. Burgue. | Disponibilizar informações sobre pedidos para os clientes e gerencia as vendas e os pedidos.
 
 ## 3.2 Principais necessidades da parte interessada
 
 Necessidade | Prioridade | Interesses | Solução atual | Solução proposta
 -- | -- | -- | -- | --
-Gerir a vida acadêmica dos alunos. | Alta | Manter o controle diário de entrada/saída dos alunos e controlar as atividades acadêmicas. | Método manual e ineficiente, utilizando também o aplicativo Acadêmicos Total Pais e Filhos. | Exercer uma gerência mais eficiente da vida acadêmica dos alunos com o auxílio de um software com maior confiabilidade que o sistema anterior.
-Notificar os responsáveis. | Alta | Informar os responsáveis sobre entrada/saída e vida acadêmica dos alunos | Os responsáveis recebem um SMS sobre a entrada dos alunos, mas não possuem uma forma digital de acessar o histórico do alunos. | Os responsáveis receberão um SMS informando a entrada e saída do aluno, além de uma plataforma web para acessar o histórico escolar do estudante.
+Gerir pedidos. | Alta | Manter o controle diário de entrada/saída dos pedidos e produtos. | Método manual e ineficiente. | Exercer uma gerência mais eficiente com o auxílio de um software com confiabilidade e disponibilidade.
+Gerir vendas. | Alta | Informar sobre as vendas feitas em um determinado período além de contabilizar os gastos  | Método manual e ineficiente. | O app vai gerar uma pagina com o histórico das vendas feitas e dos estoque de produtos.
 
 # 4 Visão geral do produto
 ## 4.1 Perspectiva do Produto
-O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída dos alunos utilizando um leitor de códigos de barra, existente na instituição. O leitor vai fazer a identificação de cada aluno através da carteirinha, dessa forma os respectivos responsáveis receberão um SMS informando o horário de entrada ou saída do aluno. Cada responsável terá acesso ao histórico escolar do aluno, que fornecerá informações como: número de faltas, boletim escolar e advertências ou suspensões.
+O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída dos peidos utilizando um histórico com data e hora. o gerente e os funcionários terão acesso ao histórico de vendas e de produtos, que fornecerá informações como: número de vendas, estoque de produtos e pedidos feitos ou em espera.
 
 
 
