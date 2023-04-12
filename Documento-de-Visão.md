@@ -57,10 +57,6 @@ Necessidade | Prioridade | Interesses | Solução atual | Solução proposta
 Gerir pedidos. | Alta | Manter o controle diário de entrada/saída dos pedidos e produtos. | Método manual e ineficiente. | Exercer uma gerência mais eficiente com o auxílio de um software com confiabilidade e disponibilidade.
 Gerir vendas. | Alta | Informar sobre as vendas feitas em um determinado período além de contabilizar os gastos  | Método manual e ineficiente. | O app vai gerar uma pagina com o histórico das vendas feitas e dos estoque de produtos.
 
-# 4 Visão geral do produto
-## 4.1 Perspectiva do Produto
-O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída dos peidos utilizando um histórico com data e hora. o gerente e os funcionários terão acesso ao histórico de vendas e de produtos, que fornecerá informações como: número de vendas, estoque de produtos e pedidos feitos ou em espera.
-
 
 
 
