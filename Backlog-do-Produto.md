@@ -23,6 +23,6 @@ US03 - Manter funcionórios.
 US04 -  Visualizar os pedidos
 
 ## Valor Agregado
-O usuário diretor/secretário conseguirá realizar ações básicas(cadastrar, deletar, editar e consultar) nos módulos de turmas, disciplinas, alunos e professores.
-O usuário aluno conseguirá visualizar seu boletim.
+O usuário gerente/funcionário conseguirá realizar ações básicas(cadastrar, deletar, editar e consultar) nos pedidos e produtos.
+O usuário cliente conseguirá visualizar seus pedidos e estados de entrega.
 
