@@ -6,6 +6,7 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
 
 # 2. Visão dos Casos de Uso
+![Diagrama sem nome drawio](https://github.com/Ianmax-Ribeiro/delivery/assets/127786675/255c737d-726b-4377-a456-729ec6b9f6ba)
 ## 2.1 Atores de Casos de Uso
 
 
@@ -38,3 +39,6 @@ UC13 - Manter corpo docente | Criar, alterar ou deletar um membro do corpo docen
 UC14 - Fazer login | Acessar funcionalidades do sistema.
 # 3. Visão Lógica
 ## 3.1 Classe
+![Diagrama sem nome drawio (1)](https://github.com/Ianmax-Ribeiro/delivery/assets/127786675/d7339b6b-4954-4375-a1e3-5b295c533446)
+
+
