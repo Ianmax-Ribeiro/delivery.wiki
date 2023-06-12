@@ -12,31 +12,25 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 
 Ator | Descrição
 -- | --
-Adm(Diretor) | O adm irá manter os dados do corpo docente, dos alunos e poderá consultar os dados dos alunos
-Aluno | O aluno irá registrar sua entrada e saída e poderá consultar seus dados
-Responsável | O responsável pode consultar os dados do aluno e será notificado da sua entrada e saída
-Professor | O professor pode consultar dados dos alunos e gerar notificação
-Secretário | O secretário pode registrar nota e consultar dados dos aluno
+Adm(gerente) | O adm irá manter os dados do estabelecimento, poderá consultar os dados.
+Cliente | O cliente irá registrar sua entrada e saída e poderá consultar seus dados, além dados de seus pedidos e dos produtos.
+Funcionario | Pode consultar dados dos produtos, pedidos e gerar notificação para os mesmos.
+Atendente | O secretário pode registrar pedidos e consultar dados dos mesmos.
 ## 
 ## 2.2 Descrições de Casos de Uso
 
 
 Caso de Uso | Descrição
 -- | --
-UC01 - Manter alunos | Criar, alterar ou deletar um aluno.
-UC02 - Registrar advertência | Registrar uma nova advertência para um aluno.
-UC03 - Registrar suspensões | Registrar uma nova suspensão para um aluno.
+UC01 - Manter produtos | Criar, alterar ou deletar um produto.
+UC02 - Registrar pedidos | Registrar uma novo pedido para um cliente/usuário.
+UC03 - Registrar  | Registrar uma nova suspensão para um aluno.
 UC04 - Registrar notificação | Registrar notificação para aluno.
-UC05 - Manter Responsáveis | Criar, alterar ou deletar um responsável de um aluno
-UC06 - Consultar aluno | Fazer a busca pelo o histórico de um aluno.
-UC07 - Visualizar número de faltas | Acessar o número de faltas de um determinado aluno.
-UC08 - Visualizar Boletim | Acessar o boletim de um determinado aluno.
-UC09 - Visualizar advertências/suspensões | Acessar o número de advertências/suspensões de um determinado aluno.
-UC10 - Dar nota | Adicionar notas dos alunos.
-UC11 - Registrar entrada/saída | Registrar a hora de entrada ou saída do aluno.
-UC12 - Notificar os Responsáveis | Mandar SMS para os responsáveis após entrada/saída do aluno.
-UC13 - Manter corpo docente | Criar, alterar ou deletar um membro do corpo docente.
-UC14 - Fazer login | Acessar funcionalidades do sistema.
+UC05 - Consultar pedido | Fazer a busca pelo o histórico de um pedido.
+UC06 - Visualizar número de pedidos | Acessar o número de pedidos.
+UC07 - Visualizar cardápio | Acessar o cardápio.
+UC08 - Registrar entrada/saída | Registrar a hora de entrada ou saída de pedidos.
+UC09 - Fazer login | Acessar funcionalidades do sistema.
 # 3. Visão Lógica
 ## 3.1 Classe
 ![Diagrama sem nome drawio (1)](https://github.com/Ianmax-Ribeiro/delivery/assets/127786675/d7339b6b-4954-4375-a1e3-5b295c533446)
